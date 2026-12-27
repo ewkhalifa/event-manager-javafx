@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.idea/
+*.class
+out/
+target/
+.ipynb_checkpoints/
