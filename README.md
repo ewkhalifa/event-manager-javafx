@@ -1,6 +1,16 @@
-# Event manager · ICS 108
+# Event Manager · ICS 108
 
-JavaFX desktop prototype for browsing events and managing a local catalog. The application reads and writes `src/ems/events.txt`. Keep a backup if you edit the samples.
+A JavaFX desktop application with two ways to use the same event catalog. Visitors can browse events and book a ticket. Administrators can create, edit and delete listings, then save the catalog locally.
+
+## Try a complete workflow
+
+1. Open **Admin** and create an event with a title, date, location and capacity.
+2. Choose **Save Events** to write the catalog to [events.txt](src/ems/events.txt).
+3. Open the visitor view, use **Next** or **Previous** to find the event and choose **Book**. Use fictional details for the demo.
+
+## How it works
+
+[EMS.java](src/ems/EMS.java) builds the JavaFX screens. [EMSCore.java](src/ems/EMSCore.java) manages the in-memory collections of events, users and tickets. The text file stores the event catalog. Back it up before editing sample events.
 
 ## Run locally
 
